@@ -1,0 +1,141 @@
+:root{
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --primary:#0b5fff;
+  --text:#222;
+  --muted:#6b7280;
+}
+
+*{box-sizing:
+border-box}
+
+body{
+font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; 
+margin:0; background:var(--bg); 
+color:var(--text); 
+line-height:1.5}
+
+.container{
+max-width:1000px;
+margin:0 auto;
+padding:24px}
+
+.header, .hero{
+padding:28px 0}
+
+.hero{
+background:linear-gradient(90deg, rgba(11,95,255,0.06), rgba(11,95,255,0.02));
+border-bottom:1px solid rgba(0,0,0,0.04)}
+
+.hero .container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:16px}
+
+.name{
+margin:0;
+font-size:32px}
+
+.subtitle{
+margin:6px 0 0;
+color:var(--muted)}
+
+.location{
+margin:4px 0 0;
+color:var(--muted)}
+
+.contact{
+list-style:none;
+padding:0;
+margin:0;
+text-align:right}
+
+.contact li{
+margin-bottom:6px}
+
+.contact a{
+color:var(--primary);
+text-decoration:none}
+
+.photo-container{
+text-align:center}
+
+.profile-photo{
+width:140px;
+height:140px;
+border-radius:50%;
+object-fit:cover;
+border:3px solid var(--primary);
+box-shadow:0 0 12px rgba(0,0,0,0.15)}
+
+/* ESTILOS BOTON MODO DIA / NOCHE */
+.theme-toggle-container{
+text-align:center;
+margin-top:10px}
+
+.theme-button{background:var(--primary);
+color:white;
+border:none;padding:8px 16px;
+border-radius:8px;
+cursor:pointer;font-size:14px;
+transition:background 0.3s;}
+
+.theme-button:hover{
+background:#004ad9}
+
+
+/* MODO OSCURO */
+body.dark-mode{
+--bg:#1e1e1e;
+--card:#2b2b2b;
+--text:#f5f5f5;
+--muted:#a0a0a0;
+--primary:#4b8bff;}
+
+body.dark-mode a{
+color:#82b4ff}
+
+body.dark-mode .card{
+box-shadow:0 6px 18px rgba(255,255,255,0.05)}
+
+/*  FIN ESTILOS BOTON MODO DIA / NOCHE */
+
+.main-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:18px;
+margin-top:18px}
+
+.card{
+background:var(--card);
+padding:18px;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(13,20,30,0.04)}
+
+.card h2{
+margin-top:0}
+
+.skill-list{
+columns:2; 
+-webkit-columns:2; 
+column-gap:24px}
+
+.about{
+grid-column:1 / -1}
+
+.links ul, .education ul, .skills ul, .soft-skills ul{
+padding-left:18px}
+
+.footer{
+padding:18px 0;
+text-align:center;
+color:var(--muted);
+font-size:14px}
+
+@media (max-width:800px){
+  .hero .container{flex-direction:column;align-items:flex-start}
+  .contact{text-align:left}
+  .main-grid{grid-template-columns:1fr}
+  .skill-list{columns:1}
+}
